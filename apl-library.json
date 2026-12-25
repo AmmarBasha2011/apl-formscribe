@@ -1,0 +1,20 @@
+{
+  "name": "formscribe",
+  "package": "formscribe",
+  "version": "1.0.0",
+  "title": "مكتبة formscribe للغة APL",
+  "description": "مكتبة formscribe للغة APL. كلمات عربية للغة APL تلف حزمة formscribe.",
+  "entry": "formscribe_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "formscribe"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "formscribe"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-formscribe"
+}
