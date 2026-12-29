@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة formscribe للغة APL
 
 مكتبة formscribe للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `formscribe`.
